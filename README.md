@@ -1,34 +1,35 @@
-### Sales Analysis & Visualization Dashboard - Excel Project
+# Sports Sales Analysis
 
-### Overview
+Excel dashboard on about 113K sales records of bikes, clothing and accessories in six countries, 2011 to 2016.
 
-This dashboard visualizes sports sales data, including profits, order quantities, and cost breakdowns across various dimensions such as year/month, country, gender, age group, and product categories.
+![Dashboard preview](images/dashboard.png)
 
-### Sections
+## Headline numbers
 
--**Profits Per Year/Month**: Line chart showing profit trends over time.
+| Metric | Value |
+| --- | --- |
+| Revenue | $85.3M |
+| Cost | $53.0M |
+| Profit | $32.2M |
+| Units ordered | 1.35M |
 
--**Profits vs Revenue**: Bar chart comparing profits and revenue.
+## Key insights
 
--**Profits Per Gender**: Pie chart displaying profit distribution by gender.
+- Profit is broken down by year and month, gender, country, age group and product sub-category.
+- A map shows where order volume concentrates.
 
--**Cost vs Profits**: Donut chart illustrating cost and profit allocation.
+## Tools
 
--**Profits Per Product Category/Subcategory**: Bar chart detailing profits by product type.
+Excel · Power Query · Pivot Tables · Charts and map
 
--**Profits Per Country/Age Group**: Bar chart showing profit distribution by country and age group.
+## Repository structure
 
--**Order Quantity Per Country/State**: Bar chart indicating order volumes by location.
+```text
+├── dashboard/Sales(Analyzing&Visualization).xlsx
+├── images/dashboard.png
+└── README.md
+```
 
--**Orders Density**: World map highlighting order density by region.
+## How to open
 
-
-### Tools Used
-
--**Excel**: Used for initial data entry and basic calculations.
-
--**Power Query**: Employed for data cleaning, transformation, and preparation.
-
--**Pivot Table**: Utilized for summarizing and analyzing data to create the dashboard visuals.
-
-![Sٍales Dashboard Preview](image.png)
+Download the workbook and open it in Microsoft Excel (desktop). Slicers and the data model do not work fully in the web preview.
