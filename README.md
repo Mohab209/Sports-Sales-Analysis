@@ -1,5 +1,7 @@
 # Sports Sales Analysis
 
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
+
 Excel dashboard on about 113K sales records of bikes, clothing and accessories in six countries, 2011 to 2016.
 
 ![Dashboard preview](images/dashboard.png)
@@ -33,3 +35,9 @@ Excel · Power Query · Pivot Tables · Charts and map
 ## How to open
 
 Download the workbook and open it in Microsoft Excel (desktop). Slicers and the data model do not work fully in the web preview.
+
+---
+
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
+
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
