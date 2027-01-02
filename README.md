@@ -1,34 +1,43 @@
-### Sales Analysis & Visualization Dashboard - Excel Project
+# Sports Sales Analysis
 
-### Overview
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square)
 
-This dashboard visualizes sports sales data, including profits, order quantities, and cost breakdowns across various dimensions such as year/month, country, gender, age group, and product categories.
+Excel dashboard on about 113K sales records of bikes, clothing and accessories in six countries, 2011 to 2016.
 
-### Sections
+![Dashboard preview](images/dashboard.png)
 
--**Profits Per Year/Month**: Line chart showing profit trends over time.
+## Headline numbers
 
--**Profits vs Revenue**: Bar chart comparing profits and revenue.
+| Metric | Value |
+| --- | --- |
+| Revenue | $85.3M |
+| Cost | $53.0M |
+| Profit | $32.2M |
+| Units ordered | 1.35M |
 
--**Profits Per Gender**: Pie chart displaying profit distribution by gender.
+## Key insights
 
--**Cost vs Profits**: Donut chart illustrating cost and profit allocation.
+- Profit is broken down by year and month, gender, country, age group and product sub-category.
+- A map shows where order volume concentrates.
 
--**Profits Per Product Category/Subcategory**: Bar chart detailing profits by product type.
+## Tools
 
--**Profits Per Country/Age Group**: Bar chart showing profit distribution by country and age group.
+Excel · Power Query · Pivot Tables · Charts and map
 
--**Order Quantity Per Country/State**: Bar chart indicating order volumes by location.
+## Repository structure
 
--**Orders Density**: World map highlighting order density by region.
+```text
+├── dashboard/Sales(Analyzing&Visualization).xlsx
+├── images/dashboard.png
+└── README.md
+```
 
+## How to open
 
-### Tools Used
+Download the workbook and open it in Microsoft Excel (desktop). Slicers and the data model do not work fully in the web preview.
 
--**Excel**: Used for initial data entry and basic calculations.
+---
 
--**Power Query**: Employed for data cleaning, transformation, and preparation.
+**Mohab Ahmed** · Junior Data Analyst | Data Analysis Instructor | PL-300
 
--**Pivot Table**: Utilized for summarizing and analyzing data to create the dashboard visuals.
-
-![Sٍales Dashboard Preview](image.png)
+[LinkedIn](https://www.linkedin.com/in/mohabhigazy) · [More projects](https://github.com/Mohab209)
